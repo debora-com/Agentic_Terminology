@@ -11,66 +11,52 @@
 
 .. _chapter-overview:
 
-.. only:: html
-
-    .. admonition:: This is a document template
-        :class: tip
-
-        Replace the ``<placeholders>`` and the *lorem ipsum* text throughout with
-        your own content. This landing page is the document's front matter:
-
-        * **Abstract**, **History**, **Authors**, **Keywords** and **Foreword**
-          are standard front-matter sections — keep them and fill them in.
-        * **Chapters 1–4** demonstrate the authoring system (text, figures,
-          tables, diagrams, and API references). Read them, then replace their
-          content with your specification.
-
-        This notice appears on the web version only; it is excluded from the
-        published PDF. See the project ``CONTRIBUTING`` guide for how to build and publish.
-
-Title of this document
-========================
+Proposed terms and definitions for agentic AI: agents, parties, tasks and roles
+===============================================================================
 
 .. only:: html
 
-    **<subtitle of this document>**
+    **Contribution FG-TIDA-WG0-060 to WG0 (Use Cases, Taxonomy and Terminology)**
 
 .. raw:: latex
 
-    \begin{center}\textbf{<subtitle of this document>}\end{center}
+    \begin{center}\textbf{Contribution FG-TIDA-WG0-060 to WG0 (Use Cases, Taxonomy and Terminology)}\end{center}
 
 Abstract
 --------
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+This contribution proposes a set of terms and definitions to WG0 for the FG-TIDA glossary.
 
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
-fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
-culpa qui officia deserunt mollit anim id est laborum.
+The terms cover the AI agent itself, the parties around it (principal, subject, user,
+creator, deployer), the work it is given (task, context, job, intent, action) and the
+roles that agents take in an interaction (agent client, agent server, holder agent,
+verifier agent). The contribution also lists the points on which WG0 is invited to
+decide, in particular the relation between "user" and "principal" and between "job" and
+"task", and two terms that remain to be defined.
+
+This contribution targets an existing working group, WG0.
 
 History
 -------
 
 .. list-table::
     :header-rows: 1
-    :widths: 10 26 18 14 32
+    :widths: 10 40 16 14 20
 
     * - Version
       - Document
-      - Approval
+      - Date
       - Focus Group
       - Working Group
-    * - <version>
-      - <title>
-      - <date>
+    * - 0.6
+      - Proposed terms and definitions for agentic AI: agents, parties, tasks and roles
+      - 2026-11-26
       - TIDA
-      - <acronym>
+      - WG0
 
 To access this Document as a PDF, open the published documentation site in your web
 browser and click the PDF download link, or navigate directly to
-https://debora-com.github.io/CUTEspecs/specification.pdf.
+https://debora-com.github.io/Agentic_Terminology/specification.pdf.
 
 Authors
 -------
@@ -82,17 +68,27 @@ Authors
     * - Name
       - Affiliation
       - Contact
-    * - <Jane Doe>
-      - <Organization / Company>
-      - <jane.doe@example.com>
-    * - <John Smith>
-      - <Organization / Company>
-      - <john.smith@example.com>
+    * - Debora Comparin
+      - Thales; Co-Chair, FG-TIDA
+      - debora.comparin@thalesgroup.com
+    * - Ward Duchamps
+      - Thales
+      - \-
+    * - Paul Sydney Orozco
+      - Thales
+      - \-
+    * - Alejandro Yonatan Arguello
+      - Thales
+      - \-
+    * - Frank Van Damme
+      - Thales
+      - \-
 
 Keywords
 --------
 
-Lorem, ipsum, dolor, consectetur, adipiscing.
+Agentic AI; AI agent; terminology; principal; subject; task; agent client; agent server;
+agent instance.
 
 .. raw:: latex
 
@@ -102,63 +98,16 @@ Lorem, ipsum, dolor, consectetur, adipiscing.
 Foreword
 --------
 
-Agentic AI systems now act as autonomous entities capable of reasoning, planning, and
-executing tasks across services, infrastructures, and organizational boundaries. This
-fundamentally changes the nature of identity in digital systems: identity is no longer
-limited to human users and static machine instances but must also encompass autonomous,
-dynamic, and goal-oriented agents. And identity alone is insufficient — the core question
-extends beyond "what an entity is" to "whether, and under what conditions, that entity
-should be trusted to act".
+This document is a contribution to FG-TIDA WG0. It has not been adopted by the working
+group.
 
-The Focus Group on Trust and Identity for humans and agentic AI (FG-TIDA) addresses trust
-management and interoperable digital identity infrastructure for humans and for agentic AI,
-supporting the development of secure, trustworthy digital ecosystems in which humans and
-agentic AI can safely interact and collaborate.
+WG0 maintains the FG-TIDA glossary. Its charter asks it to start from terminology that
+already exists, to record the source of each definition, and to flag the terms that carry
+more than one definition.
 
-FG-TIDA was established under Recommendation ITU-T A.7 (Focus groups: Establishment and
-working procedures), with ITU-T Study Group 17 as its parent group. Further details are
-available in the group's terms of reference.
-
-For more news and updates about the TIDA Community, including its supporter organizations,
-please refer to the community's published resources.
-
-.. raw:: latex
-
-    \osiacenternextsection
-
-Note
-----
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
-nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit
-voluptatem accusantium doloremque laudantium.
-
-.. Intellectual Property Rights — section commented out. To restore it, remove the
-   leading ".." and the indentation below, and re-add a ".. raw:: latex" block with
-   "\osiacenternextsection" before the heading (to centre it on the PDF).
-
-   Intellectual Property Rights
-   ----------------------------
-
-   ITU draws attention to the possibility that the practice or implementation of this
-   Recommendation may involve the use of a claimed Intellectual Property Right. ITU takes no
-   position concerning the evidence, validity or applicability of claimed Intellectual Property
-   Rights, whether asserted by ITU members or others outside of the Recommendation development
-   process.
-
-   As of the date of approval of this Recommendation, ITU had not received notice of intellectual
-   property, protected by patents/software copyrights, which may be required to implement this
-   Recommendation. However, implementers are cautioned that this may not represent the latest
-   information and are therefore strongly urged to consult the appropriate ITU-T databases
-   available via the ITU-T website at http://www.itu.int/ITU-T/ipr/.
-   Implementers should also be aware that the organization that originated the technically
-   equivalent document listed in the Bibliography may have received notices of intellectual
-   property required for the implementation of this Recommendation.
+This contribution offers WG0 a first set of terms for agentic AI. They are proposed as
+candidate entries: WG0 is invited to take them into the glossary, to align them with the
+definitions of other working groups, and to resolve the points listed in clause 4.
 
 .. raw:: latex
 
@@ -180,10 +129,7 @@ voluptatem accusantium doloremque laudantium.
     :numbered:
     :hidden:
 
-    chapters/01_chapter1
-    chapters/02_chapter2
-    chapters/03_chapter3
-    chapters/04_chapter4/index
-    chapters/05_annex/index
-    chapters/06_appendix/index
-    chapters/07_references
+    chapters/01_references
+    chapters/02_definitions
+    chapters/03_abbreviations
+    chapters/04_points_for_wg0
