@@ -14,26 +14,20 @@ Anything you contribute is offered as input to the Working Group's work and may 
 
 ---
 
-## About this template
+# Proposed terms and definitions for agentic AI: agents, parties, tasks and roles
 
-*When a work item is created from this template, replace this whole section with the metadata of the work item (see the skeleton below), a short description, and the link to its published site.*
+Contribution FG-TIDA-WG0-060 to FG-TIDA WG0 (Use Cases, Taxonomy, and Terminology). It proposes terms and definitions for the FG-TIDA glossary: the AI agent, the parties around it (principal, subject, user, creator, deployer), the work it is given (task, context, job, intent, action) and the roles agents take in an interaction (agent client, agent server, holder agent, verifier agent). It also lists the points on which WG0 is invited to decide.
 
-This is the shared TIDA specification template: one source that builds a modern web page and a print-ready PDF, with support for diagrams and auto-generated API references. The pages below are produced by this repository, so they double as the template's documentation.
+**See the document live:** [Web page](https://debora-com.github.io/Agentic_Terminology/) · [PDF](https://debora-com.github.io/Agentic_Terminology/specification.pdf)
 
-**See the template live:** [Web page](https://fg-tida.github.io/spec-template/) · [PDF](https://fg-tida.github.io/spec-template/specification.pdf)
-
-The document sources are in `src/doc/` (front matter in `index.rst`, chapters in `chapters/`). To modify the template or to learn how to build and preview it, see [CONTRIBUTING.md](CONTRIBUTING.md).
-
-Built with [CUTEspecs](https://github.com/cutespecs/cutespecs).
-
-### Metadata skeleton for your work item
+The document sources are in `src/doc/` (front matter in `index.rst`, chapters in `chapters/`). It is built with [CUTEspecs](https://github.com/cutespecs/cutespecs) from the TIDA specification template; to build and preview it locally, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 | Field | Value |
 | --- | --- |
-| Title | |
-| Acronym | |
-| Authors | |
-| Working Group | |
-| DataTracker record | |
-| Status | |
-| Published site | |
+| Title | Proposed terms and definitions for agentic AI: agents, parties, tasks and roles |
+| Acronym | FG-TIDA-WG0-060 |
+| Authors | Debora Comparin, Ward Duchamps, Paul Sydney Orozco, Alejandro Yonatan Arguello, Frank Van Damme |
+| Working Group | WG0: Use Cases, Taxonomy, and Terminology (UCT) |
+| DataTracker record | https://tida-datatracker.org/doc/fg-tida-contribution-108/ |
+| Status | Version 0.6 (2026-11-26), contribution not adopted by WG0 |
+| Published site | https://debora-com.github.io/Agentic_Terminology/ |
