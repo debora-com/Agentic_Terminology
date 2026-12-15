@@ -107,7 +107,7 @@ more than one definition.
 
 This contribution offers WG0 a first set of terms for agentic AI. They are proposed as
 candidate entries: WG0 is invited to take them into the glossary, to align them with the
-definitions of other working groups, and to resolve the points listed in clause 4.
+definitions of other working groups, and to resolve the points listed in clause 3.
 
 .. raw:: latex
 
@@ -129,7 +129,7 @@ definitions of other working groups, and to resolve the points listed in clause 
     :numbered:
     :hidden:
 
-    chapters/01_references
-    chapters/02_definitions
-    chapters/03_abbreviations
-    chapters/04_points_for_wg0
+    chapters/01_definitions
+    chapters/02_abbreviations
+    chapters/03_points_for_wg0
+    chapters/04_references
