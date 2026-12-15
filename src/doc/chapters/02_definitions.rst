@@ -62,9 +62,11 @@ Terms defined in this contribution
 This contribution defines the following terms. The diagram below illustrates the primary
 stakeholders and components that participate in the ecosystem of an AI Agent.
 
-:todo:`Figure 1 - The AI Agent Ecosystem: the image (fig-1-ai-agent-ecosystem.png) is
-published with contribution FG-TIDA-WG0-060 on the FG-TIDA Datatracker and still has to be
-added to src/doc/images/ and referenced here with a figure directive.`
+.. figure:: ../images/fig-1-ai-agent-ecosystem.png
+    :width: 90%
+    :alt: The AI Agent Ecosystem
+
+    The AI Agent Ecosystem
 
 .. _term-action:
 
